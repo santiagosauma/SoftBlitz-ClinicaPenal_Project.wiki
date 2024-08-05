@@ -5,7 +5,7 @@
 ### Jefe: Luis Santiago Sauma Peñaloza
 ![image](https://github.com/user-attachments/assets/15c706b7-6f17-4e08-965e-67046c8aeb9b)
 ### Sub-Jefe: Abdiel Fritsche Barajas
-![image](https://github.com/user-attachments/assets/b40817af-977a-41ab-809e-17014550cf9b)
+![image](https://github.com/user-attachments/assets/764b73ad-b475-489e-bd73-61b1645b2e8b)
 ### Developer: Leonardo Zamudio Gómez
 ![image](https://github.com/user-attachments/assets/24a3528a-9ae7-4de7-84fa-4c462b5d5f10)
 ### Developer: Francisco Vaquera Saavedra
