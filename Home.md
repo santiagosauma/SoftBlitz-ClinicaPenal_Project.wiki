@@ -1,5 +1,4 @@
-# SoftBlitz
-### Consultora TI
+# SoftBlitz - Consultora de TI
 
 ## Roles
 ### Jefe: Luis Santiago Sauma Peñaloza
