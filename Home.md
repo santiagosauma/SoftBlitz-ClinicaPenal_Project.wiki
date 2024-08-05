@@ -7,7 +7,7 @@
 ### Sub-Jefe: Abdiel Fritsche Barajas
 ![image](https://github.com/user-attachments/assets/764b73ad-b475-489e-bd73-61b1645b2e8b)
 ### Developer: Leonardo Zamudio Gómez
-![image](https://github.com/user-attachments/assets/24a3528a-9ae7-4de7-84fa-4c462b5d5f10)
+![image](https://github.com/user-attachments/assets/5eb905d6-40db-49b7-b138-1f53c3ac2214)
 ### Developer: Francisco Vaquera Saavedra
 ![image](https://github.com/user-attachments/assets/9628df31-0efa-40ba-80f1-847b3d664d5d)
 ### Developer: César Eduardo Cortés Gaytán
