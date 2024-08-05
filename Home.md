@@ -1,5 +1,5 @@
 # SoftBlitz - Consultora de TI
-Consultora de desarrollo de software dedicada a brindar soluciones eficientes y personalizadas. Con un enfoque en la innovación y la calidad, nuestro equipo de expertos utiliza tecnologías avanzadas para desarrollar aplicaciones robustas y escalables. Nos comprometemos a transformar ideas en productos digitales exitosos, asegurando la satisfacción del cliente y el cumplimiento de plazos.
+Consultora de desarrollo de software dedicada a brindar soluciones eficientes y personalizadas. Con un enfoque en la innovación y la calidad, nuestro equipo de utiliza tecnologías avanzadas para desarrollar aplicaciones robustas y escalables. Nos comprometemos a transformar ideas en productos digitales exitosos, asegurando la satisfacción del cliente y el cumplimiento de plazos.
 
 ## Roles
 ### Jefe: Luis Santiago Sauma Peñaloza
