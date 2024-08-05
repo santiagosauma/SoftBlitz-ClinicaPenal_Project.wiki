@@ -2,9 +2,9 @@
 ### Consultora TI
 
 ## Roles
-### Jefe: 
-### Sub-Jefe:  
+### Jefe: Luis Santiago Sauma Peñaloza
+### Sub-Jefe: Abdiel Fritsche Barajas
 ### Developer: Leonardo 
-### Developer: 
-### Developer: 
+### Developer: Francisco Vaquera Saavedra
+### Developer: César Eduardo Cortés Gaytán
 
