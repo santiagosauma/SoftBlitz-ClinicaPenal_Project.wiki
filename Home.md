@@ -10,6 +10,4 @@ Consultora de desarrollo de software dedicada a brindar soluciones eficientes y 
 ![image](https://github.com/user-attachments/assets/5eb905d6-40db-49b7-b138-1f53c3ac2214)
 ### Developer: Francisco Vaquera Saavedra
 ![image](https://github.com/user-attachments/assets/9628df31-0efa-40ba-80f1-847b3d664d5d)
-### Developer: César Eduardo Cortés Gaytán
-![image](https://github.com/user-attachments/assets/7a56cb9b-fc18-4f66-8baf-547af6cace43)
 
